@@ -1,4 +1,4 @@
-import { useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 
 export default function ProductDetailPage() {
   const param = useParams();
@@ -7,6 +7,9 @@ export default function ProductDetailPage() {
     <>
       <h1>Product Details!</h1>
       <p>{param.productId}</p>
+      <Link to=".." relative="path">
+        Back
+      </Link>
     </>
   );
 }
